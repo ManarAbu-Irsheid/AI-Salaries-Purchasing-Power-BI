@@ -32,14 +32,14 @@ Three distinct datasets were cleaned, standardized, and modeled in Power BI:
 ## Dashboard Pages & Visuals
 
 ### 1. Salary & Job Overview
-![Salary & Job Overview](screenshots/page1_overview.png)
+
 * **Average AI Salary by Experience Level:** Highlights clear career progression from Entry-Level (~$78K) to Executive (~$195K).
 * **Job Distribution by Work Mode:** Shows market dominance of On-site (`51.21%`) and Remote (`43.75%`), with Hybrid at `5.03%`.
 * **Average Salary vs. Cost of Living Index by Country:** Demonstrates a positive correlation between higher living costs and nominal compensation.
 * **Synchronized Slicers:** Interactive filtering by `work_year` and `experience_level` synced across both report pages.
 
 ### 2. Purchasing Power & Inflation
-![Purchasing Power & Inflation](screenshots/page2_purchasing_power.png)
+
 * **Executive KPI Cards:** Summarizes `Avg Nominal Salary ($137.57K)`, `Purchasing Power Gap ($178.28K)`, `Avg Inflation Rate % (14.63%)`, and `Real Purchasing Power ($315.85K)`.
 * **Global Inflation Rate Trend Over Years:** Tracks inflation peaking near `20%` in 2020 and declining sharply to under `10%` in 2024.
 * **Nominal Salary vs. Real Purchasing Power by Country:** Reveals that countries with moderate living costs (such as Mexico, Canada, and Brazil) deliver superior real purchasing power compared to nominal-salary leaders alone.
